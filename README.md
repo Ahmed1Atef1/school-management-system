@@ -350,29 +350,6 @@ The LMS includes a relational database architecture featuring:
 
 ---
 
-# 📂 Suggested Screenshots Folder Structure
-
-```text
-assets/screenshots/
-│
-├── admin_dashboard.png
-├── admin_management.png
-├── student_dashboard.png
-├── student_activity.png
-├── teacher_dashboard.png
-├── classroom_management.png
-├── achievements.png
-├── xp_system.png
-├── notifications.png
-├── messages.png
-├── attendance.png
-├── grades.png
-├── assignments.png
-└── assignment_workflow.png
-```
-
----
-
 # ⚙️ Installation
 
 ## 1️⃣ Clone Repository

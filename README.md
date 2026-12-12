@@ -10,7 +10,7 @@
 ![XAMPP](https://img.shields.io/badge/XAMPP-Local%20Server-FB7A24?style=for-the-badge&logo=xampp)
 ![phpMyAdmin](https://img.shields.io/badge/phpMyAdmin-Database%20Management-6C78AF?style=for-the-badge&logo=phpmyadmin)
 
-### 📚 Modular School Management & Learning Management System
+### Modular School Management & Learning Management System
 
 A modern role-based LMS platform featuring gamification, notifications, analytics, attendance workflows, assignments, grades, and interactive dashboards for students, teachers, and administrators.
 
@@ -26,15 +26,15 @@ A modern role-based LMS platform featuring gamification, notifications, analytic
 
 The project originally started as a traditional CRUD-based academic project, then evolved into a scalable modular educational platform featuring:
 
-- 🎯 Role-Based Portals
-- 🏆 Gamification System
-- 🔔 Real-Time Notifications
-- 📊 Interactive Dashboards
-- 📝 Assignment & Grading Workflows
-- 📅 Attendance Tracking
-- 📈 Educational Analytics
-- 🧠 Modular Architecture
-- 🔐 Authentication & Authorization
+- Role-Based Portals
+- Gamification System
+- Real-Time Notifications
+- Interactive Dashboards
+- Assignment & Grading Workflows
+- Attendance Tracking
+- Educational Analytics
+- Modular Architecture
+- Authentication & Authorization
 
 The platform focuses heavily on:
 - scalability
@@ -47,9 +47,9 @@ The platform focuses heavily on:
 
 # 🚀 Core Features
 
-## 👨‍💼 Administrator Portal
+## Administrator Portal
 
-### 🔧 Management System
+### Management System
 - Manage students
 - Manage teachers
 - Manage classrooms
@@ -57,14 +57,14 @@ The platform focuses heavily on:
 - Manage courses
 - Enrollment management
 
-### 🔐 Security & Control
+### Security & Control
 - Role-Based Access Control (RBAC)
 - Protected admin modules
 - Centralized authentication
 - Session management
 - Shared validation system
 
-### 📊 Administrative Dashboard
+### Administrative Dashboard
 - Real-time metrics
 - Student/teacher distribution
 - System activity overview
@@ -72,23 +72,23 @@ The platform focuses heavily on:
 
 ---
 
-## 👨‍🏫 Teacher Portal
+## Teacher Portal
 
-### 📊 Classroom Intelligence Dashboard
+### Classroom Intelligence Dashboard
 - Attendance analytics
 - Grade tracking
 - Assignment monitoring
 - Student performance insights
 - Course statistics
 
-### 📝 Academic Workflow System
+### Academic Workflow System
 - Create assignments
 - Grade students
 - Record attendance
 - Track course activity
 - Manage classroom operations
 
-### 🔔 Communication System
+### Communication System
 - Send announcements
 - Teacher-to-student messaging
 - Notification integration
@@ -96,9 +96,9 @@ The platform focuses heavily on:
 
 ---
 
-## 👨‍🎓 Student Portal
+## Student Portal
 
-### 🎒 Interactive LMS Experience
+### Interactive LMS Experience
 - Personalized dashboard
 - Course overview
 - Assignment tracking
@@ -107,7 +107,7 @@ The platform focuses heavily on:
 - Notifications center
 - Educational activity feed
 
-### 🏆 Gamification System
+### Gamification System
 - XP system
 - Achievement badges
 - Student levels
@@ -217,7 +217,7 @@ School-Management/
 
 # 📊 LMS Workflows
 
-## 📝 Assignment Workflow
+## Assignment Workflow
 
 ```text
 Teacher Creates Assignment
@@ -233,7 +233,7 @@ Dashboard & Activity Feed Update
 
 ---
 
-## 📅 Attendance Workflow
+## Attendance Workflow
 
 ```text
 Teacher Marks Attendance
@@ -247,7 +247,7 @@ Gamification & Dashboard Updated
 
 ---
 
-## 🏆 Achievement Workflow
+## Achievement Workflow
 
 ```text
 Student Completes LMS Activities
@@ -296,7 +296,7 @@ The LMS includes a relational database architecture featuring:
 
 # 📱 Application Preview
 
-## 👨‍💼 Admin Dashboard
+## Admin Dashboard
 
 | System Overview | User Management |
 |---|---|
@@ -304,7 +304,7 @@ The LMS includes a relational database architecture featuring:
 
 ---
 
-## 🎓 Student Dashboard
+## Student Dashboard
 
 | Main Student Dashboard | Student Activity Feed |
 |---|---|
@@ -312,7 +312,7 @@ The LMS includes a relational database architecture featuring:
 
 ---
 
-## 👨‍🏫 Teacher Dashboard
+## Teacher Dashboard
 
 | Teacher Analytics | Classroom Management |
 |---|---|
@@ -320,7 +320,7 @@ The LMS includes a relational database architecture featuring:
 
 ---
 
-## 🏆 Gamification System
+## Gamification System
 
 | Achievements System | XP & Levels |
 |---|---|
@@ -328,7 +328,7 @@ The LMS includes a relational database architecture featuring:
 
 ---
 
-## 🔔 Notifications & Messaging
+## Notifications & Messaging
 
 | Notifications Center | Teacher Messaging |
 |---|---|
@@ -336,7 +336,7 @@ The LMS includes a relational database architecture featuring:
 
 ---
 
-## 📅 Attendance & Grades
+## Attendance & Grades
 
 | Attendance Tracking | Grades Dashboard |
 |---|---|
@@ -344,7 +344,7 @@ The LMS includes a relational database architecture featuring:
 
 ---
 
-## 📝 Assignments System
+## Assignments System
 
 | Assignments Overview | Assignment Workflow |
 |---|---|
@@ -409,7 +409,7 @@ http://localhost/School-Management/
 
 # 🌐 Live Demo
 
-> 🚧 Deployment in progress...
+> Deployment in progress...
 
 Planned deployment options:
 - InfinityFree
@@ -472,10 +472,10 @@ Software Engineer
 
 <div align="center">
 
-### 🎓 LearnSphere — Modern Educational Platform Prototype
+### LearnSphere — Modern Educational Platform Prototype
 
 Built with PHP, MySQL, Bootstrap, JavaScript & Modular Architecture
 
-⭐ If you like the project, consider starring the repository.
+If you like the project, consider starring the repository.
 
 </div>

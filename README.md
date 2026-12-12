@@ -14,6 +14,8 @@
 
 A modern role-based LMS platform featuring gamification, notifications, analytics, attendance workflows, assignments, grades, and interactive dashboards for students, teachers, and administrators.
 
+**[📖 Case study](https://ahmedatef.dev/projects/school-management) · [🌐 Portfolio](https://ahmedatef.dev)**
+
 </div>
 
 ---
@@ -464,6 +466,7 @@ Business Information Systems (BIS) Student
 
 - GitHub: https://github.com/Ahmed1Atef1
 - LinkedIn: https://www.linkedin.com/in/ahmed-atef-15f234/
+- Portfolio: https://ahmedatef.dev
 
 ---
 
